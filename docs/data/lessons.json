@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:00:08.586108+00:00",
+  "generated_at": "2026-12-22T10:59:00.244667+00:00",
   "studios": [
     {
       "id": "rehabfit",
@@ -15,7 +15,7 @@
       "city": "Brno",
       "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
       "website": "https://pilates-place.cz/",
-      "lessons_found": 450
+      "lessons_found": 441
     },
     {
       "id": "ystudio",
@@ -31,7 +31,7 @@
       "city": "Brno",
       "address": "Purkyňova 8, Brno",
       "website": "https://yoga-place.cz/",
-      "lessons_found": 101
+      "lessons_found": 99
     },
     {
       "id": "jogavbrne",
@@ -135,7 +135,7 @@
       "end_time": "18:00",
       "instructor": "Eva N.",
       "capacity_total": null,
-      "capacity_free": 10,
+      "capacity_free": 9,
       "booking_url": "https://www.rehabfit.cz/",
       "source": "isportsystem"
     },
@@ -199,7 +199,7 @@
       "end_time": "18:00",
       "instructor": "Eva N.",
       "capacity_total": null,
-      "capacity_free": 10,
+      "capacity_free": 9,
       "booking_url": "https://www.rehabfit.cz/",
       "source": "isportsystem"
     },
@@ -263,7 +263,7 @@
       "end_time": "18:00",
       "instructor": "Eva N.",
       "capacity_total": null,
-      "capacity_free": 10,
+      "capacity_free": 9,
       "booking_url": "https://www.rehabfit.cz/",
       "source": "isportsystem"
     },
@@ -311,7 +311,7 @@
       "end_time": "18:00",
       "instructor": "Eva N.",
       "capacity_total": null,
-      "capacity_free": 10,
+      "capacity_free": 9,
       "booking_url": "https://www.rehabfit.cz/",
       "source": "isportsystem"
     },
@@ -359,7 +359,7 @@
       "end_time": "18:00",
       "instructor": "Eva N.",
       "capacity_total": null,
-      "capacity_free": 10,
+      "capacity_free": 9,
       "booking_url": "https://www.rehabfit.cz/",
       "source": "isportsystem"
     },
@@ -391,7 +391,7 @@
       "end_time": "18:00",
       "instructor": "Eva N.",
       "capacity_total": null,
-      "capacity_free": 10,
+      "capacity_free": 9,
       "booking_url": "https://www.rehabfit.cz/",
       "source": "isportsystem"
     },
@@ -409,38 +409,6 @@
       "capacity_total": null,
       "capacity_free": 7,
       "booking_url": "https://www.rehabfit.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Ranní Pilates Adéla Pazderová Dnes zrušeno 9:30–10:20 Barre",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "6:30",
-      "end_time": "7:20",
-      "instructor": "Bára Hála",
-      "capacity_total": 18,
-      "capacity_free": 10,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Pilates",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "11:00",
-      "end_time": "11:50",
-      "instructor": "Bára Hála",
-      "capacity_total": 20,
-      "capacity_free": 12,
-      "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
     {
@@ -471,7 +439,7 @@
       "end_time": "16:50",
       "instructor": "Aneta Ireinová",
       "capacity_total": 20,
-      "capacity_free": 2,
+      "capacity_free": 5,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -487,7 +455,7 @@
       "end_time": "17:50",
       "instructor": "Aneta Ireinová",
       "capacity_total": 20,
-      "capacity_free": 13,
+      "capacity_free": 14,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -583,7 +551,7 @@
       "end_time": "11:35",
       "instructor": "Ema Šotková",
       "capacity_total": 15,
-      "capacity_free": 13,
+      "capacity_free": 12,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -912,62 +880,14 @@
       "studio_name": "Pilates Place",
       "city": "Brno",
       "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Ranní Pilates",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "7:00",
-      "end_time": "7:50",
-      "instructor": "Dominika Jenč",
-      "capacity_total": 18,
-      "capacity_free": 14,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "SCULPT",
-      "class_type": "ostatní",
-      "date": "2026-12-22",
-      "start_time": "8:30",
-      "end_time": "9:20",
-      "instructor": "Eliška Kudrnová",
-      "capacity_total": 17,
-      "capacity_free": 7,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Pilates flow",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "10:00",
-      "end_time": "10:50",
-      "instructor": "Lucie Kučerová",
-      "capacity_total": 18,
-      "capacity_free": 14,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Barre",
+      "class_name": "Barre Hana",
       "class_type": "pilates",
       "date": "2026-12-22",
       "start_time": "12:00",
       "end_time": "12:50",
-      "instructor": "Hana Abrahamová",
+      "instructor": "Abrahamová Pozdě",
       "capacity_total": 17,
-      "capacity_free": 6,
+      "capacity_free": 1,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -1063,7 +983,7 @@
       "end_time": "7:50",
       "instructor": "Romana Sedláčková",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -1095,7 +1015,7 @@
       "end_time": "10:50",
       "instructor": "Klaudie Břeňová",
       "capacity_total": 18,
-      "capacity_free": 12,
+      "capacity_free": 11,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -1111,7 +1031,7 @@
       "end_time": "12:50",
       "instructor": "Karolína Chmelová",
       "capacity_total": 17,
-      "capacity_free": 14,
+      "capacity_free": 15,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -1216,70 +1136,6 @@
       "studio_name": "Pilates Place",
       "city": "Brno",
       "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Pilates reformer.",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "7:00",
-      "end_time": "7:50",
-      "instructor": "Nela Pánková.",
-      "capacity_total": 6,
-      "capacity_free": 3,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Pilates reformer",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "8:15",
-      "end_time": "9:05",
-      "instructor": "Denisa Hermanová.",
-      "capacity_total": 6,
-      "capacity_free": 3,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Pilates reformer",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "9:30",
-      "end_time": "10:20",
-      "instructor": "Denisa Hermanová.",
-      "capacity_total": 6,
-      "capacity_free": 3,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
-      "class_name": "Pilates reformer",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "11:15",
-      "end_time": "12:05",
-      "instructor": "Lucie Kučerová.",
-      "capacity_total": 6,
-      "capacity_free": 3,
-      "booking_url": "https://pilates-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "pilates-place",
-      "studio_name": "Pilates Place",
-      "city": "Brno",
-      "address": "Brno-Židenice (pobočky Nová Zbrojovka, Zet.office, Titanium)",
       "class_name": "Pilates reformer",
       "class_type": "pilates",
       "date": "2026-12-22",
@@ -1303,7 +1159,7 @@
       "end_time": "17:20",
       "instructor": "Adéla Žáková.",
       "capacity_total": 6,
-      "capacity_free": 5,
+      "capacity_free": 4,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -1351,7 +1207,7 @@
       "end_time": "9:50",
       "instructor": "Lucie Kučerová.",
       "capacity_total": 6,
-      "capacity_free": 5,
+      "capacity_free": 4,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -1543,7 +1399,7 @@
       "end_time": "11:35",
       "instructor": "Ema Šotková",
       "capacity_total": 15,
-      "capacity_free": 13,
+      "capacity_free": 12,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -1559,7 +1415,7 @@
       "end_time": "16:50",
       "instructor": "Aneta Ireinová",
       "capacity_total": 20,
-      "capacity_free": 15,
+      "capacity_free": 13,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -2023,7 +1879,7 @@
       "end_time": "7:50",
       "instructor": "Romana Sedláčková",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -2055,7 +1911,7 @@
       "end_time": "10:50",
       "instructor": "Klaudie Břeňová",
       "capacity_total": 18,
-      "capacity_free": 12,
+      "capacity_free": 11,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -2071,7 +1927,7 @@
       "end_time": "12:50",
       "instructor": "Karolína Chmelová",
       "capacity_total": 17,
-      "capacity_free": 14,
+      "capacity_free": 15,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -2199,7 +2055,7 @@
       "end_time": "10:50",
       "instructor": "Hana Abrahamová",
       "capacity_total": 17,
-      "capacity_free": 12,
+      "capacity_free": 11,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -2231,7 +2087,7 @@
       "end_time": "9:50",
       "instructor": "Lucie Kučerová.",
       "capacity_total": 6,
-      "capacity_free": 5,
+      "capacity_free": 4,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -2727,7 +2583,7 @@
       "end_time": "18:50",
       "instructor": "Regina Dervišoska",
       "capacity_total": 18,
-      "capacity_free": 18,
+      "capacity_free": 17,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -3031,7 +2887,7 @@
       "end_time": "10:50",
       "instructor": "Hana Abrahamová",
       "capacity_total": 17,
-      "capacity_free": 12,
+      "capacity_free": 11,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -3463,7 +3319,7 @@
       "end_time": "18:50",
       "instructor": "Regina Dervišoska",
       "capacity_total": 18,
-      "capacity_free": 18,
+      "capacity_free": 17,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -3767,7 +3623,7 @@
       "end_time": "10:50",
       "instructor": "Hana Abrahamová",
       "capacity_total": 17,
-      "capacity_free": 12,
+      "capacity_free": 11,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -4327,7 +4183,7 @@
       "end_time": "18:50",
       "instructor": "Regina Dervišoska",
       "capacity_total": 18,
-      "capacity_free": 18,
+      "capacity_free": 17,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -5335,7 +5191,7 @@
       "end_time": "18:50",
       "instructor": "Regina Dervišoska",
       "capacity_total": 18,
-      "capacity_free": 18,
+      "capacity_free": 17,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -6439,7 +6295,7 @@
       "end_time": "18:50",
       "instructor": "Regina Dervišoska",
       "capacity_total": 18,
-      "capacity_free": 18,
+      "capacity_free": 17,
       "booking_url": "https://pilates-place.cz/",
       "source": "isportsystem"
     },
@@ -7616,12 +7472,12 @@
       "studio_name": "Y Studio",
       "city": "Brno",
       "address": "Komárovská 13, Brno-Komárov",
-      "class_name": "Individuální lekce Martina 17:00–17:50",
-      "class_type": "ostatní",
+      "class_name": "Barre Anita",
+      "class_type": "pilates",
       "date": "2026-12-22",
-      "start_time": "10:00",
-      "end_time": "11:00",
-      "instructor": "Barre Anita",
+      "start_time": "17:00",
+      "end_time": "17:50",
+      "instructor": null,
       "capacity_total": null,
       "capacity_free": 9,
       "booking_url": "https://ystudio.isportsystem.cz/",
@@ -7856,38 +7712,6 @@
       "studio_name": "Yoga Place",
       "city": "Brno",
       "address": "Purkyňova 8, Brno",
-      "class_name": "Ranní jóga pro zdravá záda",
-      "class_type": "jóga",
-      "date": "2026-12-22",
-      "start_time": "7:00",
-      "end_time": "8:00",
-      "instructor": "Mária Lieskovská",
-      "capacity_total": 18,
-      "capacity_free": 12,
-      "booking_url": "https://yoga-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "yoga-place",
-      "studio_name": "Yoga Place",
-      "city": "Brno",
-      "address": "Purkyňova 8, Brno",
-      "class_name": "Ranní pilates",
-      "class_type": "pilates",
-      "date": "2026-12-22",
-      "start_time": "8:15",
-      "end_time": "9:15",
-      "instructor": "Mária Lieskovská",
-      "capacity_total": 18,
-      "capacity_free": 7,
-      "booking_url": "https://yoga-place.cz/",
-      "source": "isportsystem"
-    },
-    {
-      "studio_id": "yoga-place",
-      "studio_name": "Yoga Place",
-      "city": "Brno",
-      "address": "Purkyňova 8, Brno",
       "class_name": "Mobility flow",
       "class_type": "ostatní",
       "date": "2026-12-22",
@@ -7895,7 +7719,7 @@
       "end_time": "16:15",
       "instructor": "Lesia Mihalikova",
       "capacity_total": 18,
-      "capacity_free": 16,
+      "capacity_free": 14,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -7927,7 +7751,7 @@
       "end_time": "18:25",
       "instructor": "Lucie Kučerová",
       "capacity_total": 18,
-      "capacity_free": 15,
+      "capacity_free": 14,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -7943,7 +7767,7 @@
       "end_time": "19:30",
       "instructor": "Lucie Kučerová",
       "capacity_total": 18,
-      "capacity_free": 14,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -7975,7 +7799,7 @@
       "end_time": "9:00",
       "instructor": "Dohnalová Franková",
       "capacity_total": 18,
-      "capacity_free": 11,
+      "capacity_free": 8,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8007,7 +7831,7 @@
       "end_time": "17:15",
       "instructor": "Dominika Maloňová",
       "capacity_total": 18,
-      "capacity_free": 18,
+      "capacity_free": 17,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8055,7 +7879,7 @@
       "end_time": "12:45",
       "instructor": "Radka Čontošová",
       "capacity_total": 18,
-      "capacity_free": 3,
+      "capacity_free": 4,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8103,7 +7927,7 @@
       "end_time": "10:00",
       "instructor": "Eliška Jandová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8167,7 +7991,7 @@
       "end_time": "17:20",
       "instructor": "Klaudie Břeňová",
       "capacity_total": 10,
-      "capacity_free": 7,
+      "capacity_free": 6,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8183,7 +8007,7 @@
       "end_time": "19:30",
       "instructor": "Klaudie Břeňová",
       "capacity_total": 10,
-      "capacity_free": 8,
+      "capacity_free": 7,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8199,7 +8023,7 @@
       "end_time": "9:00",
       "instructor": "Dohnalová Franková",
       "capacity_total": 18,
-      "capacity_free": 11,
+      "capacity_free": 8,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8231,7 +8055,7 @@
       "end_time": "17:15",
       "instructor": "Dominika Maloňová",
       "capacity_total": 18,
-      "capacity_free": 18,
+      "capacity_free": 17,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8279,7 +8103,7 @@
       "end_time": "12:45",
       "instructor": "Radka Čontošová",
       "capacity_total": 18,
-      "capacity_free": 3,
+      "capacity_free": 4,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8327,7 +8151,7 @@
       "end_time": "10:00",
       "instructor": "Eliška Jandová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8407,7 +8231,7 @@
       "end_time": "18:00",
       "instructor": "Anežka Březinová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8439,7 +8263,7 @@
       "end_time": "12:45",
       "instructor": "Radka Čontošová",
       "capacity_total": 18,
-      "capacity_free": 3,
+      "capacity_free": 4,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8487,7 +8311,7 @@
       "end_time": "10:00",
       "instructor": "Eliška Jandová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8567,7 +8391,7 @@
       "end_time": "18:00",
       "instructor": "Anežka Březinová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8631,7 +8455,7 @@
       "end_time": "12:45",
       "instructor": "Radka Čontošová",
       "capacity_total": 18,
-      "capacity_free": 3,
+      "capacity_free": 4,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8679,7 +8503,7 @@
       "end_time": "10:00",
       "instructor": "Eliška Jandová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8759,7 +8583,7 @@
       "end_time": "18:00",
       "instructor": "Anežka Březinová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8839,7 +8663,7 @@
       "end_time": "18:30",
       "instructor": "Cyril Veverka",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8903,7 +8727,7 @@
       "end_time": "10:00",
       "instructor": "Eliška Jandová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -8983,7 +8807,7 @@
       "end_time": "18:00",
       "instructor": "Anežka Březinová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -9063,7 +8887,7 @@
       "end_time": "18:30",
       "instructor": "Cyril Veverka",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -9111,7 +8935,7 @@
       "end_time": "10:00",
       "instructor": "Eliška Jandová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -9191,7 +9015,7 @@
       "end_time": "18:00",
       "instructor": "Anežka Březinová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -9271,7 +9095,7 @@
       "end_time": "18:30",
       "instructor": "Cyril Veverka",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -9351,7 +9175,7 @@
       "end_time": "18:00",
       "instructor": "Anežka Březinová",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
@@ -9431,7 +9255,7 @@
       "end_time": "18:30",
       "instructor": "Cyril Veverka",
       "capacity_total": 18,
-      "capacity_free": 17,
+      "capacity_free": 16,
       "booking_url": "https://yoga-place.cz/",
       "source": "isportsystem"
     },
